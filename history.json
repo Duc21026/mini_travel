@@ -166,5 +166,48 @@
     "type": "chat",
     "message": "hello",
     "response": "Hello! How are you doing today? Is there something I can help you with or would you like to chat?"
+  },
+  {
+    "user": "user",
+    "timestamp": "2025-11-08 14:36:34",
+    "type": "itinerary",
+    "input": {
+      "origin": "hà nội",
+      "destination": "hồ chí minh",
+      "dates": "2025-11-08 → 2025-11-12",
+      "interests": [
+        "nature",
+        "nightlife",
+        "shopping",
+        "museums"
+      ],
+      "pace": "tight"
+    },
+    "response": "Here is a day-by-day travel itinerary from Hà Nội to Hồ Chí Minh starting on 08/11/2025 and ending on 12/11/2025, with a focus on nature, nightlife, shopping, museums, and a tight pace:\n\n```\n{\n  \"Day 1\": {\n    \"Morning\": \"Depart from Hà Nội by bus or train to Ninh Bình ( approx. 2 hours). Visit Tràng An Landscape Complex and explore the stunning natural beauty of this UNESCO World Heritage Site.\",\n    \"Afternoon\": \"Lunch at a local restaurant in Ninh Bình, then visit the nearby Múa Island for more breathtaking scenery and boat rides.\",\n    \"Evening\": \"Return to Hà Nội and enjoy dinner at a rooftop bar overlooking the city's vibrant nightlife.\"\n  },\n  \"Day 2\": {\n    \"Morning\": \"Take an early bus or train from Hà Nội to Hanoi's Old Quarter and explore the historic streets, temples, and shops. Visit the Temple of Literature and the Imperial Citadel of Thăng Long.\",\n    \"Afternoon\": \"Visit the Museum of Ethnology to learn about Vietnam's diverse cultures and traditions.\",\n    \"Evening\": \"Enjoy a traditional Vietnamese dinner at a local restaurant and experience the city's vibrant nightlife.\"\n  },\n  \"Day 3\": {\n    \"Morning\": \"Take an overnight bus or train from Hà Nội to Hồ Chí Minh (approx. 18 hours). Arrive in the morning and check-in to your hotel.\",\n    \"Afternoon\": \"Visit the War Remnants Museum to learn about Vietnam's history during the war, then explore the nearby Ben Thanh Market for shopping and local cuisine.\",\n    \"Evening\": \"Enjoy dinner at a rooftop bar overlooking the city's vibrant nightlife and take in the views of the Saigon River.\"\n  },\n  \"Day 4\": {\n    \"Morning\": \"Visit the Cu Chi Tunnels, an extensive network of tunnels used during the war. Learn about the history and see exhibits on the tunnels' significance.\",\n    \"Afternoon\": \"Return to Hồ Chí Minh and visit the Museum of Vietnamese History to learn more about the country's rich cultural heritage.\",\n    \"Evening\": \"Enjoy dinner at a local restaurant and take in the city's lively atmosphere.\"\n  },\n  \"Day 5\": {\n    \"Morning\": \"Take a day trip to the Mekong Delta, exploring floating markets, villages, and traditional life. Return to Hồ Chí Minh in the evening.\"\n  }\n}\n```\n\nPlease note that this itinerary is just a suggestion and you should adjust it according to your personal preferences, budget, and travel style. Also, consider checking the current COVID-19 travel restrictions and guidelines before planning your trip.",
+    "itinerary": {
+      "Day 1": {
+        "Morning": "Depart from Hà Nội by bus or train to Ninh Bình ( approx. 2 hours). Visit Tràng An Landscape Complex and explore the stunning natural beauty of this UNESCO World Heritage Site.",
+        "Afternoon": "Lunch at a local restaurant in Ninh Bình, then visit the nearby Múa Island for more breathtaking scenery and boat rides.",
+        "Evening": "Return to Hà Nội and enjoy dinner at a rooftop bar overlooking the city's vibrant nightlife."
+      },
+      "Day 2": {
+        "Morning": "Take an early bus or train from Hà Nội to Hanoi's Old Quarter and explore the historic streets, temples, and shops. Visit the Temple of Literature and the Imperial Citadel of Thăng Long.",
+        "Afternoon": "Visit the Museum of Ethnology to learn about Vietnam's diverse cultures and traditions.",
+        "Evening": "Enjoy a traditional Vietnamese dinner at a local restaurant and experience the city's vibrant nightlife."
+      },
+      "Day 3": {
+        "Morning": "Take an overnight bus or train from Hà Nội to Hồ Chí Minh (approx. 18 hours). Arrive in the morning and check-in to your hotel.",
+        "Afternoon": "Visit the War Remnants Museum to learn about Vietnam's history during the war, then explore the nearby Ben Thanh Market for shopping and local cuisine.",
+        "Evening": "Enjoy dinner at a rooftop bar overlooking the city's vibrant nightlife and take in the views of the Saigon River."
+      },
+      "Day 4": {
+        "Morning": "Visit the Cu Chi Tunnels, an extensive network of tunnels used during the war. Learn about the history and see exhibits on the tunnels' significance.",
+        "Afternoon": "Return to Hồ Chí Minh and visit the Museum of Vietnamese History to learn more about the country's rich cultural heritage.",
+        "Evening": "Enjoy dinner at a local restaurant and take in the city's lively atmosphere."
+      },
+      "Day 5": {
+        "Morning": "Take a day trip to the Mekong Delta, exploring floating markets, villages, and traditional life. Return to Hồ Chí Minh in the evening."
+      }
+    }
   }
 ]

@@ -38,7 +38,7 @@ else:
     # --- Sidebar chọn model ---
     MODEL_NAME = st.sidebar.selectbox(
         "Model",
-        ["llama3.1:8b",],
+        ["llama3:8b",],
         index=0,
     )
 
